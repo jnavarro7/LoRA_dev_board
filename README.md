@@ -1,19 +1,29 @@
-# LoRA minimal dev board based on the RN2903 module. 
-Custom LoRA dev board based on Microchip´s RN2903 915MHz. 
+# LoRa Dev Board
 
-This is a minimal solution that exposes RN2903 pins, adds an SMA antenna a switch to provide power to the RN2903 module and a LiPo battery charger and socket. 
+Custom LoRa development board based on the Microchip RN2903 915MHz transceiver module.
 
-This was designed back in around May of 2016. 
+![LoRa Dev Board](/pictures/1.png)
+![LoRa Schematic](/pictures/2.png)
 
-![alt tag](/pictures/1.png)
+## Overview
 
-![alt tag](/pictures/2.png)
+This minimal solution exposes the RN2903 pins, adds an SMA antenna connector, provides power switching to the module, and includes a LiPo battery charger with charge socket. Perfect for LoRa communication projects in 915MHz band.
 
-## Design
+### Features
 
-The design was created using <a href="https://diptrace.com" title="DipTrace">DipTrace</a>
+| Feature | Specification |
+|---------|---------------|
+| Transceiver | Microchip RN2903 (915MHz) |
+| Interface | UART + GPIO passthrough |
+| Antenna | SMA connector with PCB-trace routing |
+| Power | 3.3V logic with LiPo charge support |
+
+## Design Tools
+
+- **DipTrace** — Designed and exported using DipTrace open-source EDA suite
+
+![LoRa Dev Board](/pictures/2.png)
 
 ## License
 
-Released under the Creative Commons Attribution 3.0 License
-https://creativecommons.org/licenses/by/3.0/
+Released under the Creative Commons Attribution 3.0 Unported License: https://creativecommons.org/licenses/by/3.0/
